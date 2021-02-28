@@ -12,3 +12,6 @@
 - Poca documentación
 - Se requieres versiones de herramientas específicas.
 - Fallas con la herramienta cuando se intenta correr las pruebas.
+- Demasiadas configuraciones.
+- Se debe borrar y volver a instalar algunas herramientas.
+
