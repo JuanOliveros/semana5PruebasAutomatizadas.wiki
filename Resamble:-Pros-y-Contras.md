@@ -9,4 +9,4 @@
 ### Contras
 - No genera reportes
 - Se requiere de otros frameworks que pueda especificar el uso en navegador para capturar imágenes.
-- S debe tener las mismas proporciones de comparación si no generará errores en las pruebas de regresión visual
+- Se debe tener las mismas proporciones de comparación si no generará errores en las pruebas de regresión visual
