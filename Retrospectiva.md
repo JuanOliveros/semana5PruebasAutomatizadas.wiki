@@ -1,4 +1,4 @@
-### Retrospectiva Juan Oliveros
+### Retrospectiva Daki | Juan Oliveros
 
 <table><tbody><tr><td><strong>¿Qué debo dejar de hacer? (DROP)</strong>&nbsp;</td><td><strong>¿Por qué quiero dejar de hacerlo?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?</strong>&nbsp;</td></tr><tr><td>Debo de dejar la creación y desarrollo de las pruebas o actividades a última hora.</td><td>Porque afecta la calidad de la entrega. </td></td><td>Tener una reunión más temprana con mi compañero al inicio de semana para delegar responsabilidades.</tbody></table>
 
